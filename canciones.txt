@@ -230,4 +230,11 @@ canciones = [
         "estilo":"Navideño",
         "txt":"letras/yo_no_olvido_el_ano_viejo.txt",
       },
+    {
+        "titulo":"Venezuela",
+        "idioma":"Español",
+        "interprete":"Anonimo",
+        "estilo":"Folklore",
+        "txt":"letras/venezuela.txt",
+      },
 ]

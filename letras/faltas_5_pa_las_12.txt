@@ -1,0 +1,20 @@
+letra={
+  titulo:"Faltan 5 pa' las 12",
+  tonalidad:"Am",
+  letra:`
+[Am]
+
+Las camp[E]anas de la iglesia están son[Am]ando, anunci[E]ando que el año viejo se v[Am]a,
+la alegría del año nu[G]evo vi[F]ene y[E]a, los abrazos se confunden sin ces[Am]ar. (2)
+
+	ESTRIBILLO
+Falt[A]an cinco pa' las d[Dm]oce, el año va a termin[Am]ar,
+me voy corriendo a mi c[E]asa, a abrazar a mi mam[Am]á. (2)
+
+Me perd[E]onan, que me vaya de la fi[Am]esta, pero hay [E]algo que jamás podré olvid[Am]ar,
+una linda viejec[G]ita qu[F]e me esp[E]era, en las noches de una eterna Navid[Am]ad. (2)
+	ESTRIBILLO
+
+Las camp[E]anas de la iglesia están son[Am]ando.
+`
+  };

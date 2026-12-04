@@ -1,0 +1,23 @@
+letra={
+  titulo:"Feliz Navidad",
+  tonalidad:"D",
+  letra:`
+[D] [G] [A] [D]
+
+	ESTRIBILLO
+Feliz Navid[G]ad,[A] feliz Navid[D]ad, [Bm]
+feliz Navid[G]ad, prospero [A]año y felicid[D]ad. (2)
+
+[D7] I wanna wish you a m[G]erry Christmas,[A] I wanna wish you a m[D]erry Christmas, [Bm]
+I wanna wish you a m[G]erry Christmas, from the b[A]ottom of my he[D]art. (2)
+	ESTRIBILLO
+
+[D7] I wanna wish you a m[G]erry Christmas,[A] I wanna wish you a m[D]erry Christmas, [Bm]
+I wanna wish you a m[G]erry Christmas, from the b[A]ottom of my he[D]art. (2)
+	ESTRIBILLO
+
+[D7] I wanna wish you a m[G]erry Christmas,[A] I wanna wish you a m[D]erry Christmas, [Bm]
+I wanna wish you a m[G]erry Christmas, from the b[A]ottom of my he[D]art. (2)
+	ESTRIBILLO
+`
+  };

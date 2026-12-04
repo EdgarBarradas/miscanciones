@@ -1,0 +1,17 @@
+letra={
+  titulo:"Hijo del corazón",
+  tonalidad:"A",
+  letra:`
+H[A]ijo del coraz[E]ón, d[A]eja ya de llor[E]ar,
+j[D]unto a ti yo voy a est[Bm]ar y nunca m[E]ás te han de hacer m[A]al.
+
+T[A]us ojitos de l[E]uz, el ll[A]anto no ha de nubl[E]ar,
+v[D]en aquí, mi dulce am[Bm]or, nadie nos h[E]a de separ[A]ar.
+
+H[A]ijo mío, mi am[E]or, n[A]o me importa el sufr[E]ir,
+c[D]omo un sol tú me das l[Bm]uz y das cal[E]or a mi viv[A]ir.
+
+Ven mi [D]amor,
+ven mi [A]amor.
+`
+  };

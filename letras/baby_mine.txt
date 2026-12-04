@@ -1,0 +1,17 @@
+letra={
+  titulo:"Baby mine",
+  tonalidad:"A",
+  letra:`
+B[A]aby mine, don't you cr[E]y, b[A]aby mine, dry your e[E]yes,
+r[D]est your head close to my he[Bm]art, never to p[E]art, baby of m[A]ine.
+
+L[A]ittle one when you pl[E]ay, d[A]on't you mind what they s[E]ay,
+l[D]et those eyes sparkle and sh[Bm]ine, never a t[E]ear, baby of m[A]ine.
+
+Fr[A]om your head to your t[E]oes, yo[A]u're so sweet, goodness kn[E]ows,
+y[D]ou're so precious to m[Bm]e, cute as can b[E]e, baby of m[A]ine.
+
+Baby m[D]ine,
+baby m[A]ine.
+`
+  };

@@ -1,0 +1,29 @@
+letra={
+  titulo:"Vive Venezuela",
+  tonalidad:"Bm",
+  letra:`
+	ESTRIBILLO
+Viva Venezu[Bm]ela mi p[G]atria quer[F#]ida,
+que la libertó mi hermano fue Simón Bol[Bm]ívar. (2)
+
+Gr[B]acias a la provid[Em]encia, demos los venezol[Bm]anos,
+que nos dio a ese ser hum[F#]ano, para nuestra independ[Bm]encia.
+	ESTRIBILLO
+
+Cu[B]ando Bolívar naci[Em]ó, Venezuela pegó un gr[Bm]ito,
+diciendo que había nac[F#]ido, un segundo Jesucr[Bm]isto.
+	ESTRIBILLO
+
+D[B]esde el pueblo'e Cata v[Em]engo, como buen Venezol[Bm]ano,
+y a cantar esta parr[F#]anda, con versos bolivari[Bm]anos.
+	ESTRIBILLO
+
+J[B]uró Bolívar un d[Em]ía, en territorio rom[Bm]ano,
+que libertad le dar[F#]ía, al pueblo venezol[Bm]ano.
+	ESTRIBILLO
+
+B[B]olívar no está mu[Em]erto, siempre estará en la mem[Bm]oria,
+por eso lo record[F#]amos, y así lo dice la hist[Bm]oria.
+	ESTRIBILLO
+`
+  };

@@ -1,0 +1,37 @@
+letra={
+  titulo:"Yo no olvido al año viejo",
+  tonalidad:"Cm",
+  letra:`
+
+Y[Cm]o no olvido al año vi[G]ejo, porque me ha dejado cosas muy bu[Cm]enas,
+ay yo no olvido al año vi[G]ejo, porque me ha dejado cosas muy bu[Cm]enas.
+
+	ESTRIBILLO
+Me dejó una chiva, una b[G]urra negra, una yegua blanca, y una bu[Cm]ena suegra.
+
+Me dejó una chivita, una b[G]urra muy negrita,
+una yegua muy blanquita, y una bu[Cm]ena suegra.
+	ESTRIBILLO
+
+Ay me dejó, me dejó, me dej[G]ó, me dejó cosas buenas, c[Cm]osas muy bonitas.
+
+Yo no olvido al año vi[G]ejo, porque me ha dejado cosas muy bu[Cm]enas,
+ay yo no olvido al año vi[G]ejo, porque me ha dejado cosas muy bu[Cm]enas,.
+	ESTRIBILLO
+
+Me dejó una chivita, una b[G]urra muy negrita,
+una yegua muy blanquita, y una bu[Cm]ena suegra.
+	ESTRIBILLO
+
+(eh, eh, eh, eh, eh), ay qué bu[G]eno pa' bailar,
+mira mulata, ay qué r[Cm]ico pa' cantar.
+	ESTRIBILLO
+
+Pero, pero, pero, pero, pero, pero, p[G]ido pa'
+que está esto pa' bailarlo, d[Cm]ímelo, a cantar.
+	ESTRIBILLO
+
+Ay no no no, ay yo no olvido al año vi[G]ejo que va,
+Yo no olvido al año vi[Cm]ejo otra vez.
+`
+  };

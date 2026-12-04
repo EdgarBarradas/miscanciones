@@ -1,0 +1,27 @@
+letra={
+  titulo:"Venezuela",
+  tonalidad:"D",
+  letra:`
+Ll[D]evo tu l[A]uz y tu ar[D]oma en mi piel, y el cuatro en [G]el coraz[D]ón,
+ll[F#]evo en mi sangre la esp[Bm]uma del mar, [E]y tu horizonte en mis [A]oj[A7]os.
+
+N[D]o envidio el vu[A]elo ni el n[D]ido al turpial, soy como el vi[G]ento en la mi[D]es,
+Si[F#]ento el Car[Bm]ibe, como a [A]una muj[D]er, soy así, ¿qu[A]é voy a hac[D]er?
+
+Soy desierto, selva, ni[G]eve y volc[D]án, y al and[Bm]ar, d[E]ejo mi est[A]ela, [A7]
+el rum[D]or del ll[A]ano en [D]una canci[G]ón, qu[D]e me desv[E]el[A]a, [A7]
+la muj[D]er que quiero ti[G]ene que s[D]er, coraz[Bm]ón, fu[E]ego y esp[A]uela, [A7]
+con la pi[D]el tost[A]ada c[D]omo una fl[G]or, d[D]e Venezu[A]el[D]a.
+
+C[D]on tu pais[A]aje y mis su[D]eños, me iré, por esos m[G]undos de Di[D]os,
+[F#]y tus recuerdos al [Bm]atardecer, m[E]e harán más corto el cam[A]in[A7]o.
+
+[D]Entre tus pl[A]ayas qued[D]ó mi niñez, tendida al vi[G]ento y al S[D]ol
+y [F#]esa nost[Bm]algia que s[A]ube a mi v[D]oz, sin querer s[A]e hizo canci[D]ón.
+
+De los montes quiero l[G]a inmensid[D]ad, y del r[Bm]ío[E] la acuar[A]ela, [A7]
+y de t[D]i los h[A]ijos qu[D]e sembrar[G]án, nu[D]evas estr[E]ell[A]as, [A7]
+y si un d[D]ía tengo qu[G]e naufrag[D]ar, y el tif[Bm]ón r[E]ompe mis v[A]elas, [A7]
+enterr[D]ad mi cu[A]erpo c[D]erca del m[G]ar, [D]en Venezu[A]el[D]a.
+`
+  };
